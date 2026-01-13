@@ -1,4 +1,4 @@
-import javax.swing.*;
+// Migrated to Java 17 by Java Migration Accelerator\nimport javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
 

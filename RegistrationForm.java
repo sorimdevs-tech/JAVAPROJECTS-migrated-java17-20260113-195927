@@ -1,3 +1,4 @@
+// Migrated to Java 17 by Java Migration Accelerator
 package JAVAPROJECTS;
 
 import javax.swing.*;
@@ -27,8 +28,8 @@ public class RegistrationForm extends JFrame {
             try {
                 RegistrationForm frame = new RegistrationForm();
                 frame.setVisible(true);
-            } catch (Exception e) {
-                e.printStackTrace();
+            } catch (Exception e) { // TODO: Consider catching specific exception types
+                e.printStackTrace() // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J);
             }
         });
     }

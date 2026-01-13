@@ -1,4 +1,4 @@
-import java.util.ArrayList;
+// Migrated to Java 17 by Java Migration Accelerator\nimport java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 

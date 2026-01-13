@@ -1,3 +1,4 @@
+// Migrated to Java 17 by Java Migration Accelerator
 package JAVAPROJECTS;
 
 import java.util.*;
